@@ -5,7 +5,7 @@ api/users/authenticate
 	  "Username": "jsnow",
 	  "Password": "Password#1"
 	}
-## Successful Response
+## Response
 	{
 	    "id": 1,
 	    "username": "cposada",
