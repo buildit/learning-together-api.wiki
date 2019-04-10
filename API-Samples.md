@@ -6,3 +6,10 @@
 * [Locations](https://github.com/buildit/learning-together-api/wiki/Locations-API)
 * [Roles](https://github.com/buildit/learning-together-api/wiki/Roles-API)
 * [Disciplines](https://github.com/buildit/learning-together-api/wiki/Disciplines-API) (Interests)
+# Workshops
+* Create
+* Update
+* Cancel
+* Search/List
+* Detail
+* Enroll/Unenroll
