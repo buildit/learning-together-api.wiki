@@ -3,6 +3,6 @@
 * [Registration](https://github.com/buildit/learning-together-api/wiki/Registration-API)
 * Update
 # Static Data
-* Locations
-* Roles
+* [Locations](https://github.com/buildit/learning-together-api/wiki/Locations-API)
+* [Roles](https://github.com/buildit/learning-together-api/wiki/Roles-API)
 * Disciplines (Interests)
