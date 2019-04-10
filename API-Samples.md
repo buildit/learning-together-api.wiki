@@ -5,4 +5,4 @@
 # Static Data
 * [Locations](https://github.com/buildit/learning-together-api/wiki/Locations-API)
 * [Roles](https://github.com/buildit/learning-together-api/wiki/Roles-API)
-* Disciplines (Interests)
+* [Roles](https://github.com/buildit/learning-together-api/wiki/Disciplines-API) (Interests)
