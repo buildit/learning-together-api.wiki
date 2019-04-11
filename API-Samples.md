@@ -7,7 +7,7 @@
 * [Roles](https://github.com/buildit/learning-together-api/wiki/Roles-API)
 * [Disciplines](https://github.com/buildit/learning-together-api/wiki/Disciplines-API) (Interests)
 # Workshops
-* Create
+* [Create](https://github.com/buildit/learning-together-api/wiki/Workshops-API)
 * Update
 * Cancel
 * Search/List
