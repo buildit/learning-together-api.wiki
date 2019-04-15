@@ -2,6 +2,7 @@
 * [Authentication](https://github.com/buildit/learning-together-api/wiki/Authentication-API)
 * [Registration](https://github.com/buildit/learning-together-api/wiki/Registration-API)
 * Update
+* [Image Upload](https://github.com/buildit/learning-together-api/wiki/Image-Upload)
 # Static Data
 * [Locations](https://github.com/buildit/learning-together-api/wiki/Locations-API)
 * [Roles](https://github.com/buildit/learning-together-api/wiki/Roles-API)
