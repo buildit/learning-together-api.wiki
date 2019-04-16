@@ -9,7 +9,7 @@
 * [Disciplines](https://github.com/buildit/learning-together-api/wiki/Disciplines-API) (Interests)
 # Workshops
 * [Create](https://github.com/buildit/learning-together-api/wiki/Workshops-API#Create)
-* [Detail](https://github.com/buildit/learning-together-api/wiki/User-Detail-API)
+* [Detail](https://github.com/buildit/learning-together-api/wiki/Workshop-Detail-API)
 * Update
 * Cancel
 * [List](https://github.com/buildit/learning-together-api/wiki/Workshops-API#List)
