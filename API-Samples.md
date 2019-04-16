@@ -14,7 +14,7 @@
 * Cancel
 * [List](https://github.com/buildit/learning-together-api/wiki/Workshops-API#List)
 * Detail
-* Enroll/Unenroll(https://github.com/buildit/learning-together-api/wiki/Enroll-Unenroll-API)
+* [Enroll/Unenroll](https://github.com/buildit/learning-together-api/wiki/Enroll-Unenroll-API)
 # Other
 * Search
 * [Image Upload](https://github.com/buildit/learning-together-api/wiki/Image-Upload)
