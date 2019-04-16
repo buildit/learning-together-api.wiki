@@ -1,14 +1,15 @@
 ## Endpoint
 /api/users/register
 ## Payload
-    {
-      "FirstName": "John",
-      "LastName": "Snow",
-      "Username": "jsnow",
-      "Password": "Password#1",
-      "RoleId": "1",
-      "LocationId" : "1"
-    }
+	{
+	  "FirstName": "John",
+	  "LastName": "Snow",
+	  "Username": "jsnow4",
+	  "Password": "Password#1",
+	  "RoleId": "1",
+	  "ImageUrl": "/api/images/4/16/19/318e9bba-bc46-49b7-9c0d-6d8433e65398.png",
+	  "LocationId" : "1"
+	}
 ## Response
 200 OK
 ## Notes
