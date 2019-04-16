@@ -1,7 +1,8 @@
 ## Endpoint
 api/disciplines/categories (give me all the categories)
 ## Response
-[
+
+	[
 	    {
 	        "name": "Professional Development",
 	        "id": 1
