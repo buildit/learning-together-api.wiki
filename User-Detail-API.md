@@ -1,5 +1,5 @@
 ## Endpoint
-api/locations (give me all the locations)
+api/users/{id} (give me all the locations)
 ## Response
 
 	{
