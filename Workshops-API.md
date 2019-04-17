@@ -14,13 +14,14 @@ api/workshops/create
 	    "start": "2019-04-11T17:02:00.87",
 	    "end": "2019-10-11T17:02:07.716",
 	    "webex": "https://dogeplanet.com",
-	    "imageUrl": "/api/images/bleh.png"
+	    "imageUrl": "/api/images/bleh.png",
+	    "categoryId": 1
 	}
 
 ## Response
 200 OK
 ## Notes
-Educator will be auto-populated as the logged-in user.
+Educator will be auto-populated as the logged-in user.  
 [Locations](https://github.com/buildit/learning-together-api/wiki/Locations-API)
 
 ***
