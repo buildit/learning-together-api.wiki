@@ -22,7 +22,8 @@ api/workshops/create
 200 OK
 ## Notes
 Educator will be auto-populated as the logged-in user.  
-[Locations](https://github.com/buildit/learning-together-api/wiki/Locations-API)
+[Locations](https://github.com/buildit/learning-together-api/wiki/Locations-API)  
+[Categories](https://github.com/buildit/learning-together-api/wiki/Disciplines-API)
 
 ***
 
@@ -100,3 +101,5 @@ api/workshops/filter?categoryId=**1**&startDate=**2018-04-11T00:00:00**&endDate=
 	        "workshopUsers": null
 	    }
 	    ]
+## Notes
+[Categories](https://github.com/buildit/learning-together-api/wiki/Disciplines-API)
