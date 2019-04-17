@@ -26,8 +26,11 @@ Educator will be auto-populated as the logged-in user.
 ***
 
 # List
-## Endpoint
+## Endpoints
 api/workshops
+api/workshops/filter?categoryId=1
+api/workshops/filter?startDate=2018-04-11T00:00:00&endDate=2020-04-11T00:00:00
+api/workshops/filter?categoryId=1&startDate=2018-04-11T00:00:00&endDate=2020-04-11T00:00:00
 ## Response
 
 	[
@@ -96,5 +99,3 @@ api/workshops
 	        "workshopUsers": null
 	    }
 	    ]
-## Notes
-Right now it's pretty basic and only brings back the workshop details and associated entity id's- we may want to extend to include details on educator, location, etc...
