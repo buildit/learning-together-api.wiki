@@ -11,6 +11,6 @@
 	  "LocationId" : "1"
 	}
 ## Response
-200 OK
+userid (int)
 ## Notes
 RoleId and LocationId are numeric ids, you can get a list using the [Roles](https://github.com/buildit/learning-together-api/wiki/Roles-API) and [Locations](https://github.com/buildit/learning-together-api/wiki/Locations-API) APIs
