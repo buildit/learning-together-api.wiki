@@ -2,7 +2,7 @@
 api/users/{id} (give me all the locations)
 ## Response
 
-	{
+{
 	    "id": 1,
 	    "firstName": "Chris",
 	    "lastName": "Posada",
@@ -18,40 +18,28 @@ api/users/{id} (give me all the locations)
 	        "name": "Brooklyn",
 	        "id": 1
 	    },
-	    "imageUrl": "/api/images/4/16/19/7dbaa88c-da3c-4e58-b8dd-7209645dbc70.png",
+	    "imageUrl": "/api/images/4/17/19/bfd9febc-a6a0-4dd1-abf1-1e06fe85acb1.png",
 	    "userInterests": [],
 	    "workshopsAttending": [
 	        {
 	            "workshopId": 1,
 	            "name": "So you wanna do a design sprint?",
-	            "imageUrl": null
+	            "imageUrl": null,
+	            "startDate": "2019-04-11T17:02:00.87"
 	        }
 	    ],
 	    "workshopsTeaching": [
 	        {
 	            "workshopId": 1,
 	            "name": "So you wanna do a design sprint?",
-	            "imageUrl": null
+	            "imageUrl": null,
+	            "startDate": "2019-04-11T00:00:00"
 	        },
 	        {
 	            "workshopId": 2,
 	            "name": "How to be a pirate",
-	            "imageUrl": null
-	        },
-	        {
-	            "workshopId": 3,
-	            "name": "How to be a pirate",
-	            "imageUrl": null
-	        },
-	        {
-	            "workshopId": 4,
-	            "name": "How to be a pirate",
-	            "imageUrl": null
-	        },
-	        {
-	            "workshopId": 5,
-	            "name": "How to be a pirate",
-	            "imageUrl": null
+	            "imageUrl": null,
+	            "startDate": "2019-04-11T00:00:00"
 	        }
 	    ]
 	}
