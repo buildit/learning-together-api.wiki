@@ -13,7 +13,6 @@
 * Update
 * Cancel
 * [List](https://github.com/buildit/learning-together-api/wiki/Workshops-API#List)
-* Detail
 * [Enroll/Unenroll](https://github.com/buildit/learning-together-api/wiki/Enroll-Unenroll-API)
 # Other
 * Search
