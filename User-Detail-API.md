@@ -2,7 +2,7 @@
 api/users/{id} (give me all the locations)
 ## Response
 
-{
+	{
 	    "id": 1,
 	    "firstName": "Chris",
 	    "lastName": "Posada",
