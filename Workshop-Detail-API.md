@@ -46,6 +46,7 @@ api/workshops/{id}
 	    "end": "2019-10-11T17:02:07.716",
 	    "webex": "https://dogeplanet.com",
 	    "imageUrl": null,
+	    "room": null,
 	    "workshopAttendees": [
 	        {
 	            "userId": 1,
