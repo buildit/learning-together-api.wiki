@@ -57,4 +57,4 @@ api/search?search=**text**&maxResults=**5**
 	    ]
 	}
 ## Notes
-maxResults defaults to five if not provided- that's going to be the maximum total results. Search will look through workshop titles, then user first and last names, then category names, and finally location names.
+Takes the search string provided and checks if it's contained in workshop titles, then user first and last names, then category names, and finally location names. maxResults defaults to five if not provided- and determines the maximum total results you will receive back.
