@@ -33,5 +33,6 @@ RoleId and LocationId are numeric ids, you can get a list using the [Roles](http
 200 OK
 ## Notes
 Updates can only be made by the user (ie: the userId must match the logged in userId)  
+Setting the password field to anything except null will change the user's password.  
 [Roles](https://github.com/buildit/learning-together-api/wiki/Roles-API)  
 [Locations](https://github.com/buildit/learning-together-api/wiki/Locations-API)
