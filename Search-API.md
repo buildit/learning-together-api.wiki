@@ -4,7 +4,7 @@ api/search?search=**text**&maxResults=**5**
 
 ## Response
 
-{
+	{
 	    "userResults": [
 	        {
 	            "id": 1,
