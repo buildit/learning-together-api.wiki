@@ -127,6 +127,6 @@ api/workshops/filter?categoryId=**1**&startDate=**2018-04-11T00:00:00**&endDate=
 ## Response
 200 OK
 ## Notes
-Updates can only be made by the user that created the workshop (ie: the existing educatorId must match the logged in userId) 
+Updates can only be made by the user that created the workshop (ie: the existing educatorId must match the logged in userId)  
 [Locations](https://github.com/buildit/learning-together-api/wiki/Locations-API)  
 [Categories](https://github.com/buildit/learning-together-api/wiki/Disciplines-API)
