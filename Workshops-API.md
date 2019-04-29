@@ -32,8 +32,8 @@ Educator will be auto-populated as the logged-in user.
 ## Endpoints
 api/workshops  
 api/workshops/filter?categoryId=**1**  
+api/workshops/filter?locationId=**1**  
 api/workshops/filter?startDate=**2018-04-11T00:00:00**&endDate=**2020-04-11T00:00:00**  
-api/workshops/filter?categoryId=**1**&startDate=**2018-04-11T00:00:00**&endDate=**2020-04-11T00:00:00**  
 ## Response
 
 	[
@@ -103,7 +103,10 @@ api/workshops/filter?categoryId=**1**&startDate=**2018-04-11T00:00:00**&endDate=
 	    }
 	    ]
 ## Notes
-[Categories](https://github.com/buildit/learning-together-api/wiki/Disciplines-API)
+This endpoint will not return workshops with start dates prior to DateTime.Today, or workshops that have been cancelled.  
+Filters can be stacked (ie: api/workshops/filter?categoryId=**1**&startDate=**2018-04-11T00:00:00**&endDate=**2020-04-11T00:00:00**?locationId=**1**)  
+[Categories](https://github.com/buildit/learning-together-api/wiki/Disciplines-API)  
+[Locations](https://github.com/buildit/learning-together-api/wiki/Locations-API)  
 
 ***
 
