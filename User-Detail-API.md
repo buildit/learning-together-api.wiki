@@ -1,5 +1,3 @@
-[Info](#Info) - [Update](#Update)
----
 # Info
 ## Endpoint
 api/users/{id} (give me details on the user with {id} )
@@ -45,17 +43,4 @@ api/users/{id} (give me details on the user with {id} )
 	            "startDate": "2019-04-11T00:00:00"
 	        }
 	    ]
-	}
----
-
-# Update
-## Endpoint
-PUT api/users/{id}
-## Payload
-	{
-	    "firstName": "Fname",
-	    "lastName": "LName",
-	    "roleId": 5,
-	    "locationId": 1,
-	    "imageUrl": "/api/images/4/18/19/d509ff89-7c2e-49d0-97b5-4c15445affee.jpg"
 	}
