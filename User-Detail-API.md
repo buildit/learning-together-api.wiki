@@ -1,4 +1,4 @@
-(#Info) - (#Update)
+[Info](#Info) - [Update](#Update)
 # Info
 ## Endpoint
 api/users/{id} (give me details on the user with {id} )
