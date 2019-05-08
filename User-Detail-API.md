@@ -1,5 +1,7 @@
+(#Info) - (#Update)
+# Info
 ## Endpoint
-api/users/{id} (give me all the locations)
+api/users/{id} (give me details on the user with {id} )
 ## Response
 
 	{
@@ -43,3 +45,16 @@ api/users/{id} (give me all the locations)
 	        }
 	    ]
 	}
+---
+
+# Update
+## Endpoint
+PUT api/users/{id}
+## Payload
+{
+    "firstName": "Fname",
+    "lastName": "LName",
+    "roleId": 5,
+    "locationId": 1,
+    "imageUrl": "/api/images/4/18/19/d509ff89-7c2e-49d0-97b5-4c15445affee.jpg"
+}
