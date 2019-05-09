@@ -7,8 +7,7 @@ api/users/{id} (give me details on the user with {id} )
 	    "id": 1,
 	    "firstName": "Chris",
 	    "lastName": "Posada",
-	    "username": "cposada",
-	    "password": null,
+	    "username": "cposada@here.there",
 	    "roleId": 1,
 	    "role": {
 	        "name": "Creative Technologist",
@@ -19,6 +18,7 @@ api/users/{id} (give me details on the user with {id} )
 	        "name": "Brooklyn",
 	        "id": 1
 	    },
+	    "deactivated": false,
 	    "imageUrl": "/api/images/4/17/19/bfd9febc-a6a0-4dd1-abf1-1e06fe85acb1.png",
 	    "directoryName": "Christopher Posada (Digital)",
 	    "userInterests": [{
