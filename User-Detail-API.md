@@ -20,7 +20,14 @@ api/users/{id} (give me details on the user with {id} )
 	        "id": 1
 	    },
 	    "imageUrl": "/api/images/4/17/19/bfd9febc-a6a0-4dd1-abf1-1e06fe85acb1.png",
-	    "userInterests": [],
+	    "directoryName": "Christopher Posada (Digital)",
+	    "userInterests": [{
+	        "name": "Dogs",
+	        "id": 1
+	    },{
+	        "name": "Trash Pandas",
+	        "id": 2
+	    }],
 	    "workshopsAttending": [
 	        {
 	            "workshopId": 1,
